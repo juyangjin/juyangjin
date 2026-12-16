@@ -1,13 +1,4 @@
 {
-    "repositories": {
-        "swyp-5th-team9/backend": {
-            "2026-12-09": 47
-        },
-        "swyp-5th-team9/frondend": {
-            "2026-12-09": 57
-        }
-    },
-    "total": {
-        "2026-12-09": 104
-    }
+    "repositories": {},
+    "total": {}
 }
