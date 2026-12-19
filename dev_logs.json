@@ -1,4 +1,10 @@
 {
-    "repositories": {},
-    "total": {}
+    "repositories": {
+        "swyp-5th-team9/backend": {
+            "2026-12-19": 60
+        }
+    },
+    "total": {
+        "2026-12-19": 60
+    }
 }
